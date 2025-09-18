@@ -1,0 +1,5 @@
+import "admin-lte/dist/css/adminlte.min.css";
+import "admin-lte/dist/js/adminlte.min.js";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+import "sweetalert2/dist/sweetalert2.min.css";
+import "sweetalert2/dist/sweetalert2.min.js";
